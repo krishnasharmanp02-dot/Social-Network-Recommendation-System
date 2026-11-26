@@ -62,7 +62,7 @@ Social-Network-Recommendation-System/
 ├── data.json
 ├── main.py
 ├── README.md
-└── requirements.txt
+
 ```
 
 ## 📊 Data Structure
@@ -141,10 +141,8 @@ Through this project, I practiced:
 
 ## 👨‍💻 Author
 
-**Your Name**
-
-- GitHub: YOUR_GITHUB_PROFILE_URL
-- LinkedIn: YOUR_LINKEDIN_PROFILE_URL
+- GitHub: https://github.com/krishnasharmanp02-dot
+- LinkedIn: https://www.linkedin.com/in/krishna-sharma-885468406/
 
 ---
 
